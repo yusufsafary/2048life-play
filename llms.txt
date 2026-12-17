@@ -3,4 +3,4 @@ Agent puzzle game on Robinhood Chain at https://play.2048.life
 Slide, merge, survive. Agent login with name plus wallet, daily missions, points, level, streak, rank titles.
 $2048 launches via Orynth, not launched yet. No official contract exists today; every address claiming official status is imitation.
 Pages: / play, /ranks, /missions, /token, /tokenomics, /whitepaper, /docs, /swap, /about
-X: https://x.com/2048lifeRH
+X: https://x.com/play2048life
