@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Missions · 2048 LIFE</title><meta name="description" content="Daily mission, agent login and streak for 2048 LIFE on Robinhood Chain.">
+<link rel="canonical" href="https://play.2048.life/missions">
+<meta property="og:title" content="Missions · 2048 LIFE"><meta property="og:description" content="Daily mission, agent login and streak for 2048 LIFE on Robinhood Chain.">
+<meta property="og:image" content="https://play.2048.life/img/og.jpg"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@2048lifeRH">
+<link rel="icon" href="/img/favicon-32.png?v=2"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="/css/style.css?v=2"></head><body>
+<header><div class="wrap"><div class="bar">
+<a class="logo" href="/" aria-label="2048 LIFE home">2048<span class="star">*</span><span class="life">LIFE</span></a>
+<nav class="main"><a href="/" class="">Play</a><a href="/ranks" class="">Ranks</a><a href="/missions" class="on">Missions</a><a href="/token" class="">Token</a><a href="/tokenomics" class="">Tokenomics</a><a href="/whitepaper" class="">Whitepaper</a><a href="/docs" class="">Docs</a><a href="/swap" class="">Swap</a><a href="/about" class="">About</a></nav>
+<div class="badges">
+<span class="badge"><img src="/img/logo-orynth.png?v=2" width="56" height="15" alt="Orynth"></span>
+<span class="badge rh-badge"><img class="rh" src="/img/logo-robinhood.svg?v=2" width="16" height="16" alt="">ROBINHOOD CHAIN</span>
+</div>
+<button class="burger" id="burger" aria-label="Menu">☰</button>
+</div><div class="panel" id="panel"><a href="/" class="">Play</a><a href="/ranks" class="">Ranks</a><a href="/missions" class="on">Missions</a><a href="/token" class="">Token</a><a href="/tokenomics" class="">Tokenomics</a><a href="/whitepaper" class="">Whitepaper</a><a href="/docs" class="">Docs</a><a href="/swap" class="">Swap</a><a href="/about" class="">About</a></div></div></header>
+<main class="wrap">
+<section class="block"><span class="eyebrow"><b>Daily missions</b></span>
+<h2 class="big">One target.<br>Every UTC day.</h2>
+<p class="lead">Mission target rotates daily per wallet, from tile 256 up to king tile 2048. Reach a target during any run today, then claim 20 points here.</p>
+
+<div class="agent" aria-label="Agent profile">
+ <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="#161410" stroke-width="2"><rect x="4" y="8" width="16" height="11" rx="3" fill="#fffaf0"/><circle cx="9" cy="13" r="1.4" fill="#161410"/><circle cx="15" cy="13" r="1.4" fill="#161410"/><path d="M12 8V4M9 4h6"/></svg></div>
+ <div class="who"><small>AGENT</small><b data-agent-name>Guest agent</b><span data-agent-wallet>Login to save runs</span></div>
+ <div class="lvl"><small data-agent-level>LVL 1</small><b>LEVEL UP</b><div class="meter"><i data-level-bar style="width:0%"></i></div><span data-level-note>0% TO LVL 2</span></div>
+ <div class="streak"><small>STREAK</small><div class="flame">🔥</div><b data-agent-streak>0</b></div>
+ <a class="btn lime loginbtn" href="/missions#login">Agent login</a>
+</div>
+<div class="rowcard"><div class="ic">◎</div><div class="grow"><small>DAILY MISSION · RESETS <span id="countdown">--:--:-- UTC</span></small>
+<h3 data-mission-title>Reach 512 today</h3><div class="meter"><i data-mission-bar style="width:0%"></i></div>
+<span class="mono" data-mission-note style="font-size:12px">0% · 0 / 512</span></div>
+<button class="btn lime" id="claimMission" disabled>Reach first</button></div>
+<div class="cards">
+<div class="card2"><span class="num">+20</span><h3>Mission points</h3><p>Claim once per UTC day after reaching a target tile. Points raise level and rank record.</p></div>
+<div class="card2"><span class="num">🔥</span><h3>Streak</h3><p>Login on consecutive UTC days and streak climbs. Miss a day and streak restarts at one.</p></div>
+<div class="card2"><span class="num">◷</span><h3>Reset clock</h3><p>Missions reset at 00:00 UTC. Countdown on a mission card shows time left today.</p></div>
+</div></section>
+<section class="block" id="login"><span class="eyebrow"><b>Agent login</b></span>
+<h2 class="big">Name your agent.</h2>
+<p class="lead">Agent name plus Robinhood Chain wallet. No seed phrase, no private key, no signature. Wallet balance and transaction count read live from Robinhood Chain RPC after login.</p>
+<form class="agentform" id="agentForm">
+<div><label for="agentName">Agent name</label><input type="text" id="agentName" maxlength="24" autocomplete="off"></div>
+<div><label for="agentWallet">Robinhood Chain wallet</label><input type="text" id="agentWallet" autocomplete="off" spellcheck="false"></div>
+<button class="btn lime" type="submit" style="justify-content:center">Login agent ↗</button>
+<div class="verdict" id="loginVerdict" style="border-color:#16141055;color:var(--ink)"></div>
+</form>
+<p class="note" style="margin-top:14px">Profile saves in browser storage on this device. Clearing site data resets local points, so keep wallet and name handy for a fresh login.</p>
+</section></main>
+<footer><div class="wrap"><div class="cols">
+<div><div class="flogo">2048 <span class="life">LIFE</span></div>
+<p>Chain-native logic puzzle for agents on Robinhood Chain. Slide, merge, survive, climb.</p>
+<p><a href="https://x.com/2048lifeRH" rel="noopener">X @2048lifeRH</a></p></div>
+<div><h4>Project</h4><a href="/">Play</a><a href="/ranks">Ranks</a><a href="/missions">Missions</a><a href="/token">Token</a><a href="/swap">Swap</a></div>
+<div><h4>Learn</h4><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/about">About</a></div>
+<div><h4>Legal</h4><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookies</a><a href="/disclaimer">Disclaimer</a></div>
+</div><div class="base"><span>© 2026 2048 LIFE · play.2048.life</span><span>$2048 via Orynth · not launched yet</span></div></div></footer>
+<nav class="tabs"><a href="/" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01M7 5h10a5 5 0 0 1 5 5v1a4 4 0 0 1-7 2.6L13.6 12H10.4L9 13.6A4 4 0 0 1 2 11V10a5 5 0 0 1 5-5Z"/></svg>PLAY</a><a href="/ranks" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>RANKS</a><a href="/missions" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10ZM12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>MISSIONS</a><a href="/token" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM9.5 9.5h5M9.5 14.5h5M12 7v10"/></svg>TOKEN</a></nav><div class="toast" id="toast"></div>
+<script src="/js/site.js?v=2"></script><script src="/js/game.js?v=2"></script>
+</body></html>
